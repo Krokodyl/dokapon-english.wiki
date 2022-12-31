@@ -1,6 +1,7 @@
 ## Empty Space
 
 [[/images/spaces1.png|spaces1]]
+![text](images/spaces1.png)
 
 * Triggers random battle with monsters.
 * Triggers random events with NPCs.
