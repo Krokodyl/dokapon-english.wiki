@@ -47,3 +47,10 @@
   * **Panacea** cures Paralysis, Poison and Weak
   * **Amulet** cures Curse
 * Dying cures all statuses
+
+## Wanted
+
+[[/images/wanted.png|wanted.png]]    [[/images/wanted-icon.png|wanted-icon.png]]
+
+If you try to rob a shop or a town and fail, you become **Wanted**.
+The king puts a bounty on your head.

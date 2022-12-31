@@ -90,6 +90,9 @@ When you go to the castle, the king will make a comment based on your Attack val
 
 ## Shops
 
+There are 3 types of shop selling different things.
+They can 
+
 ### Item shop
 
 [[/images/shops1.png|shops1.png]]
