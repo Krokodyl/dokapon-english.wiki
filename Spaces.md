@@ -60,6 +60,8 @@ Landing on a town with another player will trigger a battle.
 
 ## Churches
 
+[[/images/church.png|church.png]]
+
 There's one church on each continent except Asia.
 
 Visiting a church lets you:
@@ -69,6 +71,8 @@ Visiting a church lets you:
 * turn back to human if you became the devil
 
 ## Dokapon Castle
+
+[[/images/dokapon-castle.png|dokapon-castle.png]]
 
 It's the starting location of normal mode.
 In the story mode, it's the end of the tutorial area and the start of the first chapter.
