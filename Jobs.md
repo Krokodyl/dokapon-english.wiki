@@ -19,7 +19,7 @@
 ## Mage
 * +2 Magic every level
 * Good Passive: When using attack magic in a fight, the magical power increases and may cause more damage than usual.
-* Bad Passive: When you select "Attack" or "Strike" during battle, the damage dealt to the enemy may be reduced.
+* Bad Passive: When you select "Attack" or "Strike" during battle, may get -25% AT before damage calculation.
 
 ## Fighter
 * +2 to a random attribute every level
