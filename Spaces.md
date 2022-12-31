@@ -1,6 +1,6 @@
 ## Empty Space
 [[foo.jpg]]
-![empty-space](wiki/../screenshots/japanese/000.png)
+![empty-space](wiki/images/spaces1.png)
 
 * Triggers random battle with monsters.
 * Triggers random events with NPCs.
