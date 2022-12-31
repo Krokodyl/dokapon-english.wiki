@@ -70,6 +70,8 @@ Visiting a church lets you:
 * set you respawn location when you die
 * turn back to human if you became the devil
 
+In the Spring Cave (North Asia), there is a warp space that lets you teleport to any church (or Dokapon Castle) for a cost.
+
 ## Dokapon Castle
 
 [[/images/dokapon-castle.png|dokapon-castle.png]]
@@ -81,5 +83,22 @@ It acts as the church for Asia (see Church section above).
 
 If your name has been changed by another player after losing a fight, you can go there and change your name again for the cost of 1/16th of your current worth (gold + town values).
 
+When you go to the castle, the king will make a comment based on your Attack value and the Defense value of the big monster:
+* If you can kill the big monster in a single hit: "With your current attack power, you can definitely beat big monsters!"
+* If you can kill the big monster in 2 hits, 1 strike or 1 hit after focusing: "You might be able to defeat a big monster with your current attack power"
+* Otherwise: "You can't defeat the big monster with your current attack power"
 
+## Shops
+
+### Item shop
+
+[[/images/shops1.png|shops1.png]]
+
+### Magic shop
+
+[[/images/shops2.png|shops2.png]]
+
+### Weapon shop
+
+[[/images/shops3.png|shops3.png]]
 
