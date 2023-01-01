@@ -1,5 +1,7 @@
 ## Warrior
 
+[[/images/jobs/warrior.gif|warrior]]
+
 * +2 Attack every level
 * Good Passive: May get a critical hit when attacking that gives +25% AT before damage calculation.
 * Bad Passive: Magic Attack and Field Magic have a chance to misfire and have no effect (They still get used up).
