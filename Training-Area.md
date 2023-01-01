@@ -39,6 +39,9 @@ Cloak (DF +6)	| 2 (12%)	| 2 (12%)	| 4 (25%)
 [[/images/training/gold.png|gold]]
 
 This chest provides 1 chance out of 16 to get some gold.
+
 The possible values are: 100, 500, 800, 1000, 2000, 3000, 4000, 5000, 10000, 50000.
+
 The higher values have a lower chance of appearing.
+
 Based on statistical data, it seems that the expected value from a chest is around 2000 gold.
