@@ -90,12 +90,19 @@ When you go to the castle, the king will make a comment based on your Attack val
 
 ## Shops
 
-There are 3 types of shop selling different things. One of each type is present in every continent except Greenland with increasingly powerful items.
+There are 3 types of shops: Items, Gear (weapons, shields and armors) and Magic. 
+
+One of each type is present in every continent with increasingly powerful items.<br/>
+Exceptions: 
+- No Magic Shop in South America
+- No shops in Greenland
+
+
 They can be attacked for a chance at getting one of the best item sold for free at the risk of becoming Wanted. (See Wanted status) 
 
 ### Item shop
 
-[[/images/shops1.png|shops1.png]]
+[[/images/shops1.png|shops1]] [[/images/shops4.png|shops4]] [[/images/shops7.png|shops7]]
 
 Item 		| ASIA	| EU	| NA	| SA	| AFR	| AUS
 ---			| ---	| ---	| ---	| ---	| ---	| ---
@@ -128,9 +135,10 @@ Antitrap	| 120	|		|		|		|		|
 
 ### Magic shop
 
-[[/images/shops2.png|shops2.png]]
+[[/images/shops2.png|shops2]] [[/images/shops5.png|shops5]] [[/images/shops8.png|shops8]]
 
 ### Weapon shop
 
-[[/images/shops3.png|shops3.png]]
+[[/images/shops3.png|shops3]] [[/images/shops6.png|shops6]] [[/images/shops9.png|shops9]]
+
 
