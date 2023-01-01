@@ -6,7 +6,7 @@ The empty spaces will have encounters with random NPCs given advice and informat
 
 ## Gear Chests
 
-The training area in story mode has <color=red>red</color> chests that unique to this area.
+The training area in story mode has <span style="border:2px solid Tomato;">red</span> chests that unique to this area.
 
 They contain the 4 most basic weapons, shields and armors.
 
