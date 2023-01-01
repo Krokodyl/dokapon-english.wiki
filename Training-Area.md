@@ -1,6 +1,12 @@
+The training area is a map that is unique to the story mode.
+
+There are no monsters, no fights between players and no random events.
+
+The empty spaces will have encounters with random NPCs given advice and information about different aspects of the game.
+
 ## Gear Chests
 
-The training area in story mode has red chests that unique to this area.
+The training area in story mode has <color=red>red</color> chests that unique to this area.
 
 They contain the 4 most basic weapons, shields and armors.
 
