@@ -90,12 +90,41 @@ When you go to the castle, the king will make a comment based on your Attack val
 
 ## Shops
 
-There are 3 types of shop selling different things.
-They can 
+There are 3 types of shop selling different things. One of each type is present in every continent except Greenland with increasingly powerful items.
+They can be attacked for a chance at getting one of the best item sold for free at the risk of becoming Wanted. (See Wanted status) 
 
 ### Item shop
 
 [[/images/shops1.png|shops1.png]]
+
+Item 		| ASIA	| EU	| NA	| SA	| AFR	| AUS
+---			| ---	| ---	| ---	| ---	| ---	| ---
+1-Crystal	| 		|		|		| 8000	|		|
+3-Crystal	|		|		|		|		|		| 3600
+5-Crystal	| 		|		| 1200	|		| 1200	|
+6-Crystal	| 900	|		|		| 900	|		|
+2-Spinner	| 700	| 		|		|		|		|
+3-Spinner	| 1300	| 1300	| 1300	| 1300	|		|
+4-Spinner	|		|		|		|		| 3500	| 3500
+Potion		| 150 	|		|		|		|		|
+Amulet		| 400 	| 400	|		|		|		| 400
+Scanner		| 520 	| 		|		|		| 520	|
+Talaria		| 600 	| 600	|		| 600	| 600	| 600
+Vanish		| 1000 	| 		| 1000	|		|		|
+Panacea		| 1400	| 1400	|		|		| 1400	| 1400
+AT up		| 500	|		|		|		|		|
+SP up		|		| 500	|		|		|		|
+DF up		| 500	| 500	|		|		|		|
+Elixir		|		| 650	| 650	| 650	| 650	| 650
+Magic Key	|		|		| 350	| 350	|		| 350
+Snowsuit	| 850	|		|	850	|		|		|
+Shuttle		|		| 		| 1100	|		|		|
+Scuba		| 		|		|		| 750	|		|
+Rope		| 		|		|		| 1700	| 1700	|
+Boulder		|		|		|		|		| 2500	|
+Hammer		| 250	|		| 250	|		|		|
+Trap		|		| 800	|		|		|		| 800
+Antitrap	| 120	|		|		|		|		|
 
 ### Magic shop
 
