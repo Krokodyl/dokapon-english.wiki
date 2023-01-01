@@ -1,6 +1,21 @@
-magic
+## Magic
 
-Type|Name|Asia|Europe|NA|Africa|Aus|Casino Cave|Lava Cave|Rabble Tower|Freaky Mountain|Underground
+### List of Magic Shops
+
+Note: no magic shops in South America.
+
+Here is a list of the magic available in shops with their full price.
+
+Some locations may have 2 magic shops with different content.
+
+EUR=Europe NA=North America AFR=Africa AUS=Australia<br/>
+CC=Casino Cave
+LC=Lava Cave
+RT=Rabble Tower
+FM=Freaky Mountain
+UP=Underground Passage
+
+Type|Name|ASIA|EUR|NA|AFR|AUS|CC|LC|RT|FM|UP
 --- |--- |--- |--- |--- |--- |--- |--- |--- |--- |--- |--- | 
 Field Magic|SP down|100| || || || ||
 Field Magic|Fear|150| || || || ||
@@ -57,3 +72,4 @@ Defense Magic|Heal++| || ||12000| |12000|12000| |
 Defense Magic|Mirror| || ||18000| || |18000|
 Defense Magic|Shock| || |20000| || || |20000
 Defense Magic|Bounce| || || || |28000| |
+
