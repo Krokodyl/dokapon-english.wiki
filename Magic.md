@@ -17,59 +17,59 @@ UP=Underground Passage
 
 Type|Name|ASIA|EUR|NA|AFR|AUS|CC|LC|RT|FM|UP
 --- |--- |--- |--- |--- |--- |--- |--- |--- |--- |--- |--- | 
-Field Magic|SP down|100| || || || ||
-Field Magic|Fear|150| || || || ||
-Field Magic|Poison|200|200| |200| || || |
-Field Magic|DF down|280| || || || ||
-Field Magic|AT down|300|300| || || || |
-Field Magic|Silence| |400| || || || |
-Field Magic|Thunder| |800|800| ||800| ||800|
-Field Magic|Freeze| |1000|1000|1000| ||1000| ||
-Field Magic|Weaken|1200|1200| ||1200| |1200| ||
-Field Magic|Tornado| |1500| |1500|1500| || |1500|
-Field Magic|Blaze|1600|1600| || |1600|1200| |1600|
-Field Magic|Sleep| ||2000|2000|2000| ||2000| |
-Field Magic|Summon|2400| |2400| |2400| |2400| ||2400
-Field Magic|Thunder+| || |2600|2600|2600| |2600|2600|2600
-Field Magic|Poison+| || ||2800| |2800|2800| |
-Field Magic|Curse| ||3000|3000| |3000| || |3000
-Field Magic|Swap| || || |3200| ||3200|
-Field Magic|Typhoon| ||3500| ||3500| || |
-Field Magic|Silence+| || |3600| |3600| || |3600
-Field Magic|Blaze+| ||3800|3800|3800| |3800|3800|3800|3800
-Field Magic|All down| ||4000| |4000|4000| |4000|4000|4000
-Field Magic|Convoke| || || ||5800| |5800|5800
-Field Magic|Curse+| || || || |6000| |
-Field Magic|Kinesis| || || ||8000| ||8000
-Field Magic|Conjure| || || || |12000| |
-Field Magic|Mix-up| || || || |40000| |
-Attack Magic|Steal|100| || ||100| || |
-Attack Magic|Swap|500| || || ||500| |
-Attack Magic|Drain|1200|1200| || ||1200| ||1200
-Attack Magic|Fire|2000|2000|2000| ||2000| || |
-Attack Magic|Sleep| ||3000| |3000|3000| ||3000|
-Attack Magic|Rust| |4800| ||4800| || |4800|
-Attack Magic|Curse| |6000| || ||6000|6000| |6000
-Attack Magic|Clone| ||10000| ||10000| || |10000
-Attack Magic|Fire+| || |12000| ||12000| ||
-Attack Magic|Teleport| || |16000|16000| |16000| ||
-Attack Magic|Zapper| ||18000|18000| || ||18000|
-Attack Magic|Banish| || |20000| || |20000|20000|
-Attack Magic|Chiller| || ||26000| || ||26000
-Attack Magic|Aurora| || || || |38000| |
-Defense Magic|Repel|100|100|100|100|100|100|100|100|100|100
-Defense Magic|Repel+|500|500| || || || |
-Defense Magic|D-Focus|500|500| || || || |
-Defense Magic|M-Focus| |500| || || || |
-Defense Magic|Deflect| ||1000| ||1000| || |
-Defense Magic|Heal|1200| || || || ||
-Defense Magic|Seal| ||3000|3000| |3000| || |
-Defense Magic|Deflect+| || || || ||3000|3000
-Defense Magic|Charm| ||3600| || || ||
-Defense Magic|Heal+| || |4800| |4800|4800| |4800|4800
-Defense Magic|Seal+| || ||10000| |10000|10000| |
-Defense Magic|Heal++| || ||12000| |12000|12000| |
-Defense Magic|Mirror| || ||18000| || |18000|
-Defense Magic|Shock| || |20000| || || |20000
-Defense Magic|Bounce| || || || |28000| |
+Field M.|SP down|100| || || || ||
+Field M.|Fear|150| || || || ||
+Field M.|Poison|200|200| |200| || || |
+Field M.|DF down|280| || || || ||
+Field M.|AT down|300|300| || || || |
+Field M.|Silence| |400| || || || |
+Field M.|Thunder| |800|800| ||800| ||800|
+Field M.|Freeze| |1000|1000|1000| ||1000| ||
+Field M.|Weaken|1200|1200| ||1200| |1200| ||
+Field M.|Tornado| |1500| |1500|1500| || |1500|
+Field M.|Blaze|1600|1600| || |1600|1200| |1600|
+Field M.|Sleep| ||2000|2000|2000| ||2000| |
+Field M.|Summon|2400| |2400| |2400| |2400| ||2400
+Field M.|Thunder+| || |2600|2600|2600| |2600|2600|2600
+Field M.|Poison+| || ||2800| |2800|2800| |
+Field M.|Curse| ||3000|3000| |3000| || |3000
+Field M.|Swap| || || |3200| ||3200|
+Field M.|Typhoon| ||3500| ||3500| || |
+Field M.|Silence+| || |3600| |3600| || |3600
+Field M.|Blaze+| ||3800|3800|3800| |3800|3800|3800|3800
+Field M.|All down| ||4000| |4000|4000| |4000|4000|4000
+Field M.|Convoke| || || ||5800| |5800|5800
+Field M.|Curse+| || || || |6000| |
+Field M.|Kinesis| || || ||8000| ||8000
+Field M.|Conjure| || || || |12000| |
+Field M.|Mix-up| || || || |40000| |
+M. Attack|Steal|100| || ||100| || |
+M. Attack|Swap|500| || || ||500| |
+M. Attack|Drain|1200|1200| || ||1200| ||1200
+M. Attack|Fire|2000|2000|2000| ||2000| || |
+M. Attack|Sleep| ||3000| |3000|3000| ||3000|
+M. Attack|Rust| |4800| ||4800| || |4800|
+M. Attack|Curse| |6000| || ||6000|6000| |6000
+M. Attack|Clone| ||10000| ||10000| || |10000
+M. Attack|Fire+| || |12000| ||12000| ||
+M. Attack|Teleport| || |16000|16000| |16000| ||
+M. Attack|Zapper| ||18000|18000| || ||18000|
+M. Attack|Banish| || |20000| || |20000|20000|
+M. Attack|Chiller| || ||26000| || ||26000
+M. Attack|Aurora| || || || |38000| |
+M. Defense|Repel|100|100|100|100|100|100|100|100|100|100
+M. Defense|Repel+|500|500| || || || |
+M. Defense|D-Focus|500|500| || || || |
+M. Defense|M-Focus| |500| || || || |
+M. Defense|Deflect| ||1000| ||1000| || |
+M. Defense|Heal|1200| || || || ||
+M. Defense|Seal| ||3000|3000| |3000| || |
+M. Defense|Deflect+| || || || ||3000|3000
+M. Defense|Charm| ||3600| || || ||
+M. Defense|Heal+| || |4800| |4800|4800| |4800|4800
+M. Defense|Seal+| || ||10000| |10000|10000| |
+M. Defense|Heal++| || ||12000| |12000|12000| |
+M. Defense|Mirror| || ||18000| || |18000|
+M. Defense|Shock| || |20000| || || |20000
+M. Defense|Bounce| || || || |28000| |
 
