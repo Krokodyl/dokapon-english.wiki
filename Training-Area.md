@@ -1,4 +1,4 @@
-## Chests
+## Gear Chests
 
 The training area in story mode has red chests that unique to this area.
 
@@ -33,3 +33,12 @@ Shirt (DF +1)	|	7 (44%)	|	5 (31%) |	3 (19%)
 Robe (DF +3)	| 4 (25%)	| 5 (31%)	| 5 (31%)
 Jacket (DF +4) |	3 (19%) |	4 (25%) | 5 (31%)
 Cloak (DF +6)	| 2 (12%)	| 2 (12%)	| 4 (25%)	
+
+## Gold Chest
+
+[[/images/training/gold.png|gold]]
+
+This chest provides 1 chance out of 16 to get some gold.
+The possible values are: 100, 500, 800, 1000, 2000, 3000, 4000, 5000, 10000, 50000.
+The higher values have a lower chance of appearing.
+Based on statistical data, it seems that the expected value from a chest is around 2000 gold.
