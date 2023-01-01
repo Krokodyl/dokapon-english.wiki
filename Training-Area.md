@@ -1,11 +1,35 @@
 ## Chests
 
- | | | 
---- | --- | --- | ---
-Weapons		|	Knife (AT +2)	|	Dagger (AT +3)		|	Gladius (AT +6)	| Axe (AT +8)
-Shields		|	Wood Shield (DF +1)	|	Leather Shield (DF +3)	|	Buckler (DF +5)		| Bronze Shield (DF +7)
-Armors		|	Shirt (DF +1)		|	Robe (DF +3)				|	Jacket (DF +4)		| Cloak (DF +6)
+The training area in story mode has red chests that unique to this area.
 
-Chest lvl 1	|	7 (44%)	| 4 (25%) |	3 (19%)	| 2 (12%)
-Chest lvl 2	|	5 (31%)	| 5 (31%) |	4 (25%)	| 2 (12%)
-Chest lvl 3 |	3 (19%)	| 5 (31%) | 5 (31%)	| 4 (25%)	
+They contain the 4 most basic weapons, shields and armors.
+
+The odds of getting each item depends on the chest level (1, 2 or 3).
+
+Apart from the odds, the chest contents is the same for a specified type of gear.
+
+In other words, if you are lucky to get the best outcome from a chest level 1 or 2 (the Axe, the Bronze Shield or the Cloak), there is no point of going to the chest level 3. 
+
+Here are the odds out of 16 outcomes:
+
+Weapons | ![weapon1](https://raw.githubusercontent.com/wiki/Krokodyl/dokapon-english/images/training/weapon1.png) | ![weapon2](https://raw.githubusercontent.com/wiki/Krokodyl/dokapon-english/images/training/weapon2.png) | ![weapon3](https://raw.githubusercontent.com/wiki/Krokodyl/dokapon-english/images/training/weapon3.png)
+--- | --- | --- | ---
+Knife (AT +2)	|	7 (44%)	|	5 (31%) |	3 (19%)
+Dagger (AT +3)	| 4 (25%)	| 5 (31%)	| 5 (31%)
+Gladius (AT +6) |	3 (19%) |	4 (25%) | 5 (31%)
+Axe (AT +8)	| 2 (12%)	| 2 (12%)	| 4 (25%)	
+
+Shields | ![shield1](https://raw.githubusercontent.com/wiki/Krokodyl/dokapon-english/images/training/shield1.png) | ![shield2](https://raw.githubusercontent.com/wiki/Krokodyl/dokapon-english/images/training/shield2.png) | ![shield3](https://raw.githubusercontent.com/wiki/Krokodyl/dokapon-english/images/training/shield3.png)
+--- | --- | --- | ---
+Wood Shield (DF +1)	|	7 (44%)	|	5 (31%) |	3 (19%)
+Leather Shield (DF +3)	| 4 (25%)	| 5 (31%)	| 5 (31%)
+Buckler (DF +5) |	3 (19%) |	4 (25%) | 5 (31%)
+Bronze Shield (DF +7)	| 2 (12%)	| 2 (12%)	| 4 (25%)	
+
+
+Armors | ![armor1](https://raw.githubusercontent.com/wiki/Krokodyl/dokapon-english/images/training/armor1.png) | ![armor2](https://raw.githubusercontent.com/wiki/Krokodyl/dokapon-english/images/training/armor2.png) | ![armor3](https://raw.githubusercontent.com/wiki/Krokodyl/dokapon-english/images/training/armor3.png)
+--- | --- | --- | ---
+Shirt (DF +1)	|	7 (44%)	|	5 (31%) |	3 (19%)
+Robe (DF +3)	| 4 (25%)	| 5 (31%)	| 5 (31%)
+Jacket (DF +4) |	3 (19%) |	4 (25%) | 5 (31%)
+Cloak (DF +6)	| 2 (12%)	| 2 (12%)	| 4 (25%)	
