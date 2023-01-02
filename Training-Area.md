@@ -2,7 +2,7 @@ The training area is a map that is unique to the story mode.
 
 There are no monsters, no fights between players and no random events.
 
-The empty spaces will have encounters with random NPCs given advice and information about different aspects of the game.
+The empty spaces will have encounters with random NPCs giving advice and information about different aspects of the game.
 
 ## Gear Chests
 
