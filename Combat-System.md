@@ -1,1 +1,34 @@
-combat
+### Battle Cards
+
+Combats is turn-based and each turn has 2 phases: an attacking phase and defending phase.
+
+At the beginning of each turn, you choose a face down battle card.<br/>
+(Press left or right to swap cards).
+
+[[/images/training/battle-card1.png|battle-card1]]
+
+The card determines which phase you will get first.
+
+[[/images/training/battle-card2.png|battle-card2]] [[/images/training/battle-card3.png|battle-card3]]
+
+### Attacking Phase
+
+[[/images/training/combat1.png|combat1]]
+
+-- | Action | Effect
+--- | --- | ---
+Ⓐ	| Attack | A normal attack with your equipped weapon.<br/>If the enemy speed is higher, they may dodge.
+Ⓨ | Strike | A powerful attack with your equipped weapon.<br/>Deals more damage than a normal attack if it land.<br/>If the enemy speed is higher, they may dodge.<br/>If the enemy counters, they return all damage to the attacker.
+Ⓧ | Magic Attack | An attack with your equipped magic attack (The name will change accordingly).<br/>Consumes one magic use.<br/>This action is not available if you have no magic attack equipped or if you run out of uses.
+Ⓑ | Focus | You don't attack but you get a temporary bonus of +50% AT.<br/>The bonus can be stacked several times.<br/>The bonus wears off when attacking or ending the fight.
+
+[[/images/training/combat3.png|combat3]]
+
+During this phase, you can cycle through your items with Ⓡ or Ⓛ.<br/>
+If an item is usable it will appear white, if not it will be red.
+
+Using an item takes up your turn.
+
+### Defending Phase
+
+[[/images/training/combat2.png|combat2]]
