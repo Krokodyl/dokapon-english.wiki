@@ -1,7 +1,15 @@
-## Welcome to the Dokapon 3-2-1 English wiki!
+<h2>Welcome to the Dokapon 3-2-1 English wiki!</h2>
 
 ### <a href="https://github.com/Krokodyl/dokapon-english/wiki/Game-modes">Game Modes</a>
+### <a href="https://github.com/Krokodyl/dokapon-english/wiki/Jobs">Jobs</a>
 ### <a href="https://github.com/Krokodyl/dokapon-english/wiki/Combat-System">Combat System</a>
+### <a href="https://github.com/Krokodyl/dokapon-english/wiki/Spaces">Spaces</a>
+### <a href="https://github.com/Krokodyl/dokapon-english/wiki/Training-Area">Training Area</a>
+### <a href="https://github.com/Krokodyl/dokapon-english/wiki/Equipment">Equipment</a>
+### <a href="https://github.com/Krokodyl/dokapon-english/wiki/Items">Items</a>
+### <a href="https://github.com/Krokodyl/dokapon-english/wiki/Magic">Magic</a>
+### <a href="https://github.com/Krokodyl/dokapon-english/wiki/Status">Status</a>
+
 
 
 
