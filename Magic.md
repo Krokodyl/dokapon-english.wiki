@@ -41,7 +41,7 @@ Some field magic targets every player on the screen.
 
 Because the screen center is slightly off-center, it's possible for a player to be on the screen of another while not seeing them: 
 
-[[/images/magic-range-01.png|magic-range-01]][[/images/magic-range-02.png|magic-range-02]]
+[[/images/magic-range-01.png|magic-range-01]] [[/images/magic-range-02.png|magic-range-02]]
 
 ## List of Magic Shops
 
