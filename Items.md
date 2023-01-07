@@ -1,8 +1,71 @@
+## List of Items
+
+ID | Name | Effect | Duration
+--- |--- |--- |--- | 
+01 | Potion   | Restores 100 HP. |
+02 | Elixir   | Restores all your HP |
+03 | Revival  | Revives you with 50% HP. Used automatically when you die. |
+04 | Portal   | Teleports you to the target place between Dokapon Castle and any of your towns. |
+05 | Amulet   | Cures the curse status. |
+06 | MusicBox | Protects from sleep one time. |
+07 | Tonic    | +50% attack, defense and speed. When the effect wears off, sets your HP to 1.<br/>⚠ Because of the way the game encodes this effect, it can be overridden by the Field Magic **_All Down_** and vice versa. | 7 days
+08 | Talaria  | Teleports you to a random town. (In Story Mode, only picks from the accessible continents) |
+09 | Rope     | Teleports you out of a dungeon. |
+0A | Trap     | Places a trap on your space. (A trap is triggered by stopping on it and can deal damage or cause one of the 5 statuses: curse, poison, fear, frozen, weak) |
+0B | Detector | Prevents the effect of a trap. (One time use) |
+0C | Spyglass | Lets you see the battle card before a fight (one time use) |
+0D | MagicKey | Opens special chests. (One time use per key) |
+0E | Swindler | Steals an item or a field magic from another player. Sometimes betrays the user. |
+0F | Scuba    | Prevents damage from being underwater. | Passive
+10 | Bribe    | Lets you take the town of another player when visiting it. |
+11 | Bait     | Spawns a new big monster in the target town. Removes the current big monster. |
+12 | Mirror   | Protects from one field magic one time. |
+13 | RubyRing | +25% attack |
+14 | Vanish   | Skips all fights. | 7 days
+15 | 1Crystal | Lets you move 1 space. |
+16 | 2Crystal | Lets you move 2 spaces. |
+17 | 3Crystal | Lets you move 3 spaces. |
+18 | 4Crystal | Lets you move 4 spaces. |
+19 | 5Crystal | Lets you move 5 spaces. |
+1A | 6Crystal | Lets you move 6 spaces. |
+1B | 2Spinner | Gives 2 spinners to move |
+1C | 3Spinner | Gives 3 spinners to move |
+1D | 4Spinner | Gives 4 spinners to move |
+1E | 5Spinner | Gives 5 spinners to move |
+1F | Gold Bug | Randomly doubles your gold or eats it all. |
+20 | Boulder  | Spawns a impassable boulder on your space |
+21 | Hammer   | Destroys all boulders on the map |
+22 | Contract | Teleports you to the pentagram space. (Only usable by the player in last place) |
+23 | AT up    | +25% attack | 7 days
+24 | DF up    | +25% defense | 7 days
+25 | SP up    | +25% speed | 7 days
+26 | OnyxRing | +25% defense | Passive
+27 | JadeRing | +25% speed | Passive
+28 | Robber   | Steals 50% gold from a random enemy. Sometimes betrays the user and gives 50% of their gold to everyone else. |
+29 | Shuttle  | Teleports you to a random shop (In Story Mode, only picks from the accessible continents) |
+2A | Disguise | Allows you to impersonate another player and get tax money from their town |
+2B | *Spinner | Gives a random number of spinners each day | 7 days
+2C | Snowsuit | Prevents getting frozen on snow spaces | Passive
+2D | Wings    | Lets you access the Sky Palace via the Freaky Mountain top |
+2E | DokaRing | +25% attack, defense and speed (Obtained by bringing the Ruby Ring, the Onyx Ring and the Jade Ring to the king) | Passive
+2F | Panacea  | Cures poisoned, frozen and weak. |
+30 | Boots    | Prevents damage from toxic swamps | Passive
+31 | RockSkin | Other players cannot move through you. | 7 days
+32 | Permit   | Quest Item in Story Mode |
+33 | Doka.Orb | Sells for 490 000 gold in a shop or for 90 000 to the king |
+34 | Piggy    | Quest Item in Story Mode |
+35 | Roy.Ring | Quest Item in Story Mode |
+36 | Antidote | Quest Item in Story Mode |
+37 | Scanner  | Skips monster fights with lower level monsters | 7 days
+
+
 ## List of Item Shops
 
 Here is a list of the items available in shops with their full price.
 
 Some locations may have 2 item shops with different content.
+
+Note: On Saturdays, the shops prices are -25%. On Sundays, the shops are closed.
 
 EUR=Europe NA=North America SA=South America AFR=Africa AUS=Australia<br/>
 CC=Casino Cave
@@ -57,8 +120,7 @@ Boots |  |  |  |  |  |  |  |  |  |  | 360 |
 
 You may get a package to be delivered to a specific city in exchange for gold.
 
-[[/images/package.png|package]]
-The name of the item is the package icon followed by the city name.
+The name of the item is the package icon ([[/images/package.png|package]]) followed by the city name.
 
 Here is the list of these items.
 

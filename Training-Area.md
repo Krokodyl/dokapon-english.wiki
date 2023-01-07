@@ -6,7 +6,7 @@ The empty spaces will have encounters with random NPCs giving advice and informa
 
 ## Gear Chests
 
-The training area in story mode has <span style="background-color:red;">red</span> chests that unique to this area.
+The training area in story mode has red chests that unique to this area.
 
 They contain the 4 most basic weapons, shields and armors.
 
@@ -40,9 +40,38 @@ Robe (DF +3)	| 4 (25%)	| 5 (31%)	| 5 (31%)
 Jacket (DF +4) |	3 (19%) |	4 (25%) | 5 (31%)
 Cloak (DF +6)	| 2 (12%)	| 2 (12%)	| 4 (25%)	
 
+## Magic Chests
+
+[[/images/training/magic.png|magic]]
+
+This chest is unique to the training area.
+
+This chest provides basic Attack Magic and Defense Magic.
+
+Not to be confused with the yellow chest that provides Field Magic.
+
+Attack Magic | Value
+--- | ---
+Steal | 100
+Swap | 500
+Drain | 1200
+Fire | 2000
+Sleep | 3000
+Curse | 6000
+
+Defense Magic | Value
+--- | ---
+Repel | 100
+Repel+ | 500
+D-Focus | 500
+M-Focus | 500
+
+
 ## Gold Chest
 
 [[/images/training/gold.png|gold]]
+
+This chest is unique to the training area.
 
 This chest provides 1 chance out of 16 to get some gold.
 

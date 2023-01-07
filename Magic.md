@@ -2,21 +2,21 @@
 
 ID|Name|Price|Effect|Duration
 --- |--- |--- |--- |--- | 
-1 | Thunder  | 800 | Lightning damage to all enemies on a target space |
-2 | Thunder+ | 2600 | Lightning damage to all enemies on a target space |
-3 | Blaze    | 1600 | Fire damage to all enemies on a target space |
-4 | Blaze+   | 3800 | Fire damage to all enemies on a target space |
-5 | Frost    |  | Ice damage to everyone on a target space |
-6 | Fireball |  | Damage to all enemies on the map |
-7 | Dragon   |  | Damage to all enemies on the screen |
-8 | AT down  | 300 | -25% AT to a target enemy | 7 days
-9 | DF down  | 280 | -25% DF to a target enemy | 7 days
-A | SP down  | 100 | -25% SP to a target enemy | 7 days
-B | All down |  | -50% AT , DF and SP to a target enemy | 7 days
-C | Freeze   | 1000 | The target enemy is frozen | 5 days
-D | Poison   | 200 | The target enemy is poisoned | Until cured
-E | Curse    | 3000 | The target enemy is cursed | Until cured
-F | Fear     | 150 | The target enemy is feared | 7 days
+01 | Thunder  | 800 | Lightning damage to all enemies on a target space |
+02 | Thunder+ | 2600 | Lightning damage to all enemies on a target space |
+03 | Blaze    | 1600 | Fire damage to all enemies on a target space |
+04 | Blaze+   | 3800 | Fire damage to all enemies on a target space |
+05 | Frost    |  | Ice damage to everyone on a target space |
+06 | Fireball |  | Damage to all enemies on the map |
+07 | Dragon   |  | Damage to all enemies on the screen |
+08 | AT down  | 300 | -25% AT to a target enemy | 7 days
+09 | DF down  | 280 | -25% DF to a target enemy | 7 days
+0A | SP down  | 100 | -25% SP to a target enemy | 7 days
+0B | All down |  | -50% AT , DF and SP to a target enemy | 7 days
+0C | Freeze   | 1000 | The target enemy is frozen | 5 days
+0D | Poison   | 200 | The target enemy is poisoned | Until cured
+0E | Curse    | 3000 | The target enemy is cursed | Until cured
+0F | Fear     | 150 | The target enemy is feared | 7 days
 10 | Weaken   | 1200 | The target enemy is weak | 7 days
 11 | Sleep    |  | The target enemy is sleepy | 3 days
 12 | Curse+   | 6000 | Curses all enemies on the screen |

@@ -20,7 +20,7 @@ The card determines which phase you will get first.
 Ⓐ	| Attack | A normal attack with your equipped weapon.<br/>If the enemy speed is higher, they may dodge.
 Ⓨ | Strike | A powerful attack with your equipped weapon.<br/>Deals more damage than a normal attack if it land.<br/>If the enemy speed is higher, they may dodge.<br/>If the enemy counters, they return all damage to the attacker.
 Ⓧ | Magic Attack | An attack with your equipped magic attack (The name will change accordingly).<br/>Consumes one magic use.<br/>This action is not available if you have no magic attack equipped or if you run out of uses.
-Ⓑ | Focus | You don't attack but you get a temporary bonus of +50% AT.<br/>The bonus can be stacked several times.<br/>The bonus wears off when attacking or ending the fight.
+Ⓑ | Focus | You don't attack but you get a temporary bonus of +50% AT.<br/>The bonus can be stacked several times.<br/>The bonus wears off after attacking or ending the fight.
 
 [[/images/combat3.png|combat3]]
 
@@ -32,3 +32,10 @@ Using an item takes up your turn.
 ### Defending Phase
 
 [[/images/combat2.png|combat2]]
+
+-- | Action | Effect
+--- | --- | ---
+Ⓐ	| Defend | A normal attack with your equipped weapon.<br/>If the enemy speed is higher, they may dodge.
+Ⓨ | Counter | A powerful attack with your equipped weapon.<br/>Deals more damage than a normal attack if it land.<br/>If the enemy speed is higher, they may dodge.<br/>If the enemy counters, they return all damage to the attacker.
+Ⓧ | Magic Defense | An attack with your equipped magic attack (The name will change accordingly).<br/>Consumes one magic use.<br/>This action is not available if you have no magic attack equipped or if you run out of uses.
+Ⓑ | Escape | You don't attack but you get a temporary bonus of +50% AT.<br/>The bonus can be stacked several times.<br/>The bonus wears off after attacking or ending the fight.

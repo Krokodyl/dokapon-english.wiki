@@ -10,6 +10,12 @@
 On this space, if you land on another player, you will fight each other unless a random event occurs.
 The biome (plain, desert, ocean, etc.) only affects the monsters you encounter.
 
+### One-way paths
+
+[[/images/path.png|path]]
+
+Self-explanatory.
+
 ### Snow Space
 
 [[/images/spaces5.png|spaces5]]
@@ -88,6 +94,28 @@ When you go to the castle, the king will make a comment based on your Attack val
 * If you can kill the big monster in 2 hits, 1 strike or 1 hit after focusing: "You might be able to defeat a big monster with your current attack power"
 * Otherwise: "You can't defeat the big monster with your current attack power"
 
+## Castles
+
+[[/images/castle.png|castle]]
+
+There's one small castle like this on each of the 7 continents.
+
+In normal mode, they have no purpose and no effect.
+
+In story mode, they are given as a reward by the king to the player who completes the chapter quest first (The last chapter grants no castle).
+
+The value of a castle is set at the moment of acquisition.<br/>It's defined as twice the value of the most valued free town on the continent. 
+Once a castle is acquired, its value will not change even if towns are lost or leveled up later in the game.
+If there are no free towns on the continent, the castle value will be 0 and the king will mock you.
+
+Just like towns, they generate gold every day.
+The castle income is defined as the sum of all free towns income on the continent (regardless of the owner of the towns) with a maximum of 9999.
+The income will change as the towns are freed, leveled up or reclaimed by monsters.
+
+Unlike towns, castles can't be lost, robbed or stolen once they are acquired.
+
+You can stop by a castle to recover HP.
+
 ## Shops
 
 There are 3 types of shops: Items, Gear (weapons, shields and armors) and Magic. 
@@ -97,48 +125,27 @@ Exceptions:
 - No Magic Shop in South America
 - No shops in Greenland
 
+You can sell items, gear or magic for 50% of their value to any shop.
 
-They can be attacked for a chance at getting one of the best item sold for free at the risk of becoming Wanted. (See Wanted status) 
+When buying gear, the vendor automatically offers to buy back your current gear. This is not the case with Attack Magic or Defense Magic.
+
+Shops can be attacked for a chance at getting one of the best item sold for free at the risk of becoming Wanted. (See Wanted status) 
 
 ### Item shop
 
 [[/images/shops1.png|shops1]] [[/images/shops4.png|shops4]] [[/images/shops7.png|shops7]]
 
-Item 		| ASIA	| EU	| NA	| SA	| AFR	| AUS
----			| ---	| ---	| ---	| ---	| ---	| ---
-1-Crystal	| 		|		|		| 8000	|		|
-3-Crystal	|		|		|		|		|		| 3600
-5-Crystal	| 		|		| 1200	|		| 1200	|
-6-Crystal	| 900	|		|		| 900	|		|
-2-Spinner	| 700	| 		|		|		|		|
-3-Spinner	| 1300	| 1300	| 1300	| 1300	|		|
-4-Spinner	|		|		|		|		| 3500	| 3500
-Potion		| 150 	|		|		|		|		|
-Amulet		| 400 	| 400	|		|		|		| 400
-Scanner		| 520 	| 		|		|		| 520	|
-Talaria		| 600 	| 600	|		| 600	| 600	| 600
-Vanish		| 1000 	| 		| 1000	|		|		|
-Panacea		| 1400	| 1400	|		|		| 1400	| 1400
-AT up		| 500	|		|		|		|		|
-SP up		|		| 500	|		|		|		|
-DF up		| 500	| 500	|		|		|		|
-Elixir		|		| 650	| 650	| 650	| 650	| 650
-Magic Key	|		|		| 350	| 350	|		| 350
-Snowsuit	| 850	|		|	850	|		|		|
-Shuttle		|		| 		| 1100	|		|		|
-Scuba		| 		|		|		| 750	|		|
-Rope		| 		|		|		| 1700	| 1700	|
-Boulder		|		|		|		|		| 2500	|
-Hammer		| 250	|		| 250	|		|		|
-Trap		|		| 800	|		|		|		| 800
-Antitrap	| 120	|		|		|		|		|
+More info on the <a href="https://github.com/Krokodyl/dokapon-english/wiki/Items">Items</a>page
 
 ### Magic shop
 
 [[/images/shops2.png|shops2]] [[/images/shops5.png|shops5]] [[/images/shops8.png|shops8]]
 
+More info on the <a href="https://github.com/Krokodyl/dokapon-english/wiki/Magic">Magic</a>page
+
 ### Weapon shop
 
 [[/images/shops3.png|shops3]] [[/images/shops6.png|shops6]] [[/images/shops9.png|shops9]]
 
+More info on the <a href="https://github.com/Krokodyl/dokapon-english/wiki/Equipment">Equipment</a>page
 
