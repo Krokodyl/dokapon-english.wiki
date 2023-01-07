@@ -1,6 +1,49 @@
-## Magic
+## List of Field Magic
 
-### List of Magic Shops
+ID|Name|Price|Effect|Duration
+--- |--- |--- |--- |--- | 
+1 | Thunder  | 800 | Lightning damage to all enemies on a target space |
+2 | Thunder+ | 2600 | Lightning damage to all enemies on a target space |
+3 | Blaze    | 1600 | Fire damage to all enemies on a target space |
+4 | Blaze+   | 3800 | Fire damage to all enemies on a target space |
+5 | Frost    |  | Ice damage to everyone on a target space |
+6 | Fireball |  | Damage to all enemies on the map |
+7 | Dragon   |  | Damage to all enemies on the screen |
+8 | AT down  | 300 | -25% AT to a target enemy | 7 days
+9 | DF down  | 280 | -25% DF to a target enemy | 7 days
+A | SP down  | 100 | -25% SP to a target enemy | 7 days
+B | All down |  | -50% AT , DF and SP to a target enemy | 7 days
+C | Freeze   | 1000 | The target enemy is frozen | 5 days
+D | Poison   | 200 | The target enemy is poisoned | Until cured
+E | Curse    | 3000 | The target enemy is cursed | Until cured
+F | Fear     | 150 | The target enemy is feared | 7 days
+10 | Weaken   | 1200 | The target enemy is weak | 7 days
+11 | Sleep    |  | The target enemy is sleepy | 3 days
+12 | Curse+   | 6000 | Curses all enemies on the screen |
+13 | Poison+  | 2800 | Poisons all enemies on the screen |
+14 | Doom     |  | The target is doomed | ?
+15 | Tornado  | 1500 | Teleports the target enemy to a random town |
+16 | Convoke  | 5800 | Teleports all the enemies on this map to your space |
+17 | Puppet   |  | You take control of the target player<br/>(You cannot sell anything while so) | 1 day
+18 | Conjure  | 12000 | Spawns a monster on the target town |
+19 | Silence  | 400 | The target player cannot use magic | 7 days
+1A | Mix-up   | 40000 | Random effect among those:<br/>- Gives +2 to all stats<br/>- Spawns traps all over the continent<br/>- Swaps everyone's gear randomly<br/>- Swaps everyone's items and magic randomly<br/>- Swaps everyone's gold randomly | 
+1B | Typhoon  | 3500 | All players on screen are teleported to the same random town |
+1C | Summon   | 2400 | Spawns a monster on the target player |
+1D | Swap     | 3200 | You swap places with the target player |
+1E | Silence+ | 3600 | Silences all players on the map | 7 days
+1F | Invasion |  | Spawns monsters in all the towns of the continent |
+20 | Kinesis | 8000 | Teleports the target player or boulder to the target space |
+
+## Magic Range
+
+Some field magic targets every player on the screen.
+
+Because the screen center is slightly off-center, it's possible for a player to be on the screen of another while not seeing them: 
+
+[[/images/magic-range-01.png|magic-range-01]][[/images/magic-range-02.png|magic-range-02]]
+
+## List of Magic Shops
 
 Note: no magic shops in South America.
 
