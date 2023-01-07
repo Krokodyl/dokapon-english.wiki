@@ -120,7 +120,9 @@ Boots |  |  |  |  |  |  |  |  |  |  | 360 |
 
 You may get a package to be delivered to a specific city in exchange for gold.
 
-The name of the item is the package icon ([[/images/package.png|package]]) followed by the city name.
+The name of the item is: the fragile item icon ([[/images/package.png|package]]) followed by the city name.
+
+If you get attacked, there is a chance that the delivery item breaks.
 
 Here is the list of these items.
 

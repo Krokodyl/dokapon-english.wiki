@@ -22,14 +22,14 @@
 
 ## Poison
 
-[[/images/status4.png|status4.png]]
+[[/images/status5.png|status5.png]]
 
 * You take damage every turn
 * Lasts until cured
 
 ## Curse
 
-[[/images/status5.png|status5.png]]
+[[/images/status6.png|status6.png]]
 
 * When using **Attack** or **Strike** in a fight, you have a 25% chance of hitting yourself
 * Lasts until cured

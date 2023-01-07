@@ -43,6 +43,77 @@ Because the screen center is slightly off-center, it's possible for a player to 
 
 [[/images/magic-range-01.png|magic-range-01]] [[/images/magic-range-02.png|magic-range-02]]
 
+## List of Magic Attacks
+
+ID | Name | Effect
+--- | --- | ---
+01 | Fire     | Damage
+02 | Fire+    | Damage
+03 | Zapper   | Damage
+04 | Chiller  | Damage
+05 | Clone    | Damage
+06 | Teleport | Damage
+07 | Aurora   | Damage
+08 | Curse    | Deals damage and curse enemy
+09 | Sleep    | Deals damage and puts enemy to sleep
+0A | Banish   | High damage to enemy. Some damage to self.
+0B | Drain    | Drain HP
+0C | Swap     | Swap current HP
+0D | Steal    | Steals gold. Deals no damage
+0E | Rust     | Destroys equipment. Deals no damage.
+0F | Fire++   | Damage
+10 | Poison   | Deals damage and poison enemy
+11 | Steal    | Steals half gold, 1 item or 1 field magic. Deals no damage
+12 | Rust | Destroys equipment.
+13 | Charm    | Disables Attack & Strike. Deals no damage
+14 | War Cry  | Enemy is feared. May deal damage.
+15 | Massacre | Reduces the HP of all enemies in the fight to 1 digit
+16 | Slash    | May kill instantly (without triggering any revival).
+17 | Petrify  | Deals damage and turns enemy into stone
+18 | Morph    | The caster turns into a carbon copy of their opponent
+19 | Berserk | Deals damage with +50% AT
+1A | Fireblow | Damage
+1B | Soak     | Damage
+1C | Squeeze  | Deals damage, immobilizes (player cannot act in combat and takes damage every turn equals to their level)
+1D | Bind     | Deals damage and disables Counter & Escape
+1E | Sap      | Reduces the magic uses by 1.
+1F | Enflame  | Damage
+20 | Tornado  | Deals damage. May destroy armor.
+21 | Tsunami  | Damage
+22 | Execute  | Deals 9999 damage
+23 | Atomize  | May destroys all items or all magic of the opponent
+24 | Hellfire | Damage
+25 | Twister  | Damage
+26 | Thunder  | Deals damage and may destroy equipment.
+27 | Rob      | Steals items
+28 | Quake    | Deals damage and makes you skip next combat phase.
+29 | Sing | Deals damage and confuse the enemy (the buttons/actions are mixed up)
+
+## List of Magic Defenses
+
+All magic defenses have the effect of negating a magic attack.
+
+ID | Name | Additional Effect
+--- | --- | ---
+01 | Repel |
+02 | Seize | Gives 1 magic use
+03 | Seize+ | Gives 3 magic uses
+04 | Seize++ | Gives 5 magic uses
+05 | Heal | Heals 100 HP
+06 | Heal+ | Heals 200 HP
+07 | Heal++ | Heals 200 HP and gives 3 magic uses
+08 | Seal | Disables the enemy magic attack
+09 | Seal+ | Disables the enemy magic attack and magic defense
+0A | Chain | Disables the enemy Counter and Escape
+0B | Bounce | Reflects some damage back at the enemy
+0C | M-Focus | Doubles your current Magic until end of fight
+0D | D-Focus | Doubles your current Defense until end of fight
+0E | Charm | Disables the enemy Attack and Strike
+0F | Mirror | Returns the magic attack to the enemy
+10 | Bounce+ | Reflects a lot of damage back at the enemy
+
+
+
 ## List of Magic Shops
 
 Note: no magic shops in South America.
