@@ -113,10 +113,8 @@ Here is a list of the gear available in shops with their full price.
 
 Gear with special effects are not sold in shops.
 
-EUR=Europe NA=North America SA=South America AFR=Africa AUS=Australia<br/>
-FM=Freaky Mountain
+EUR=Europe NA=North America SA=South America<br/>AFR=Africa AUS=Australia
 UP=Underground Passage
-RT=Rabble Tower
 
 Name | ASIA | EUR | NA | SA | FM | AFR | UP | AUS
 --- |--- |--- |--- |--- |--- |--- |--- |--- |  
