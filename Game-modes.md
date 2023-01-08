@@ -8,9 +8,9 @@ In this mode, you can choose the character level at the start and the initial eq
 
 The initial stats are also distributed randomly based on the level.
 
-## Scenario mode
+## Story mode
 
-The scenario mode starts in a training area. There, you have two weeks to collect basic equipment from chest. There are no monsters in this area.
+The story mode starts in a training area. There, you have two weeks to collect basic equipment from chest. There are no monsters in this area.
 
 The first players to reach the castle will get bonus points to put in their stats.
 

@@ -35,7 +35,9 @@ Using an item takes up your turn.
 
 Button | Action | Effect
 --- | --- | ---
-A	| Defend | A normal attack with your equipped weapon.<br/>If the enemy speed is higher, they may dodge.
-Y | Counter | A powerful attack with your equipped weapon.<br/>Deals more damage than a normal attack if it land.<br/>If the enemy speed is higher, they may dodge.<br/>If the enemy counters, they return all damage to the attacker.
-X | Magic Defense | An attack with your equipped magic attack (The name will change accordingly).<br/>Consumes one magic use.<br/>This action is not available if you have no magic attack equipped or if you run out of uses.
-B | Escape | You don't attack but you get a temporary bonus of +50% AT.<br/>The bonus can be stacked several times.<br/>The bonus wears off after attacking or ending the fight.
+A	| Defend | Blocks the most damage against **Attack**.
+Y | Counter | Returns all damage if the enemy uses **Strike**, otherwise increases the damage taken.
+X | Magic Defense | Blocks all damage from a magic attack. Additional effects depend on your equipped magic defense. Takes extra damage from **Attack** or **Strike**.
+B | Escape | You may escape the fight at the cost of losing one of your possession. If the enemy speed is higher, escape can fail and increase any damage taken.
+
+

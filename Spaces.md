@@ -149,3 +149,54 @@ More info on the <a href="https://github.com/Krokodyl/dokapon-english/wiki/Magic
 
 More info on the <a href="https://github.com/Krokodyl/dokapon-english/wiki/Equipment">Equipment</a>page
 
+### Chests
+
+Item chests: [[/images/chests1.png|chests1]] [[/images/chests2.png|chests2]] [[/images/chests3.png|chests3]]
+Contains items
+
+Magic chests: [[/images/chests4.png|chests4]] [[/images/chests5.png|chests5]] [[/images/chests6.png|chests6]]
+Contains Field Magic
+
+Red chests: [[/images/chests7.png|chests7]]
+Contains powerful gear but many traps
+
+White chests: [[/images/chests9.png|chests9]]
+Contains powerful gear
+
+### Special chests
+
+Special chests: [[/images/chests8.png|chests8]]
+Unique chests that require a magic key to open
+
+Location | Content | Description
+------------ | ------------- | -------------
+Spring Cave (top left)			|Portal|[Item] Teleports you to Dokapon Castle or a town you own
+Spring Cave (top right)			|Convoke|[Field Magic] Brings all the players on this map to your space.
+Spring Cave (bottom right)		|Gold Bug|[Item] A bug that can double your gold or take it all. Sells for a good value.
+Casino Cave (bottom left)		|*Spinner|[Item] Gives 1 to 5 spinners to move. (Random each day) Lasts a week.
+Casino Cave (top right)			|Revival|[Item] Automatically revives you with half of your max HP when you die.
+Casino Cave (center)			|Tonic|[Item] Doubles your attack, defense and speed for a week. Sells for half of your current gold.
+Lava Cave 2F (top side)			|Spyglass| [Item] Reveals the cards before a battle. Single use.
+Lava Cave 2F (bottom side)		|Mix-up|[Field Magic] See effect below
+Lava Cave 3F (right) 			|Elven Mantle | [Armor]
+Lava Cave 3F (top left) 		|Fire Sword	| [Weapon] 
+Lava Cave 3F (bottom left) 		|Athena Shield | [Shield] 
+Lost Wood (near shop)			|Gold Bug|[Item] A bug that can double your gold or take it }all. Sells for a good value.
+Lost Wood (near stump)			|Invasion|[Field Magic] Summons monsters in all the towns of the continent.
+Freaky Mountain 2F (right)		|Jade Ring | [Item] Ring that gives +25% speed
+Freaky Mountain 2F (left)		|Fireball|[Field Magic] Deals damage to every player and boss on the same map.
+Sky Palace						|Divine Fist | [Weapon] 
+Sea Temple 2B					|Ruby Ring | [Item] Ring that gives +25% attack
+Ruins 2F						|Onyx Ring | [Item] Ring that gives +25% defense
+Underground	(top left)				|Bribe|[Item] Allows you to take over the town of another player.
+Underground	(bottom left)			|Puppet| See effect below
+Underground (left of item shop)		|Bait| [Item] Spawns a boss in the target town. The current boss is removed.
+Underground (right of item shop)	|Mirror| [Item] Protects from any field magic once.
+Rabble Tower 1F (right)			|Frost|[Field Magic] Deals ice damage to everyone on the target space.
+Rabble Tower 1F (left)			|Mix-up|[Field Magic] 
+Rabble Tower 2F (left)			|Onyx Ring | [Item] Ring that gives +25% defense
+Rabble Tower 2F (right)			|Ruby Ring | [Item] Ring that gives +25% attack
+Rabble Tower 2F (middle)		|Jade Ring | [Item] Ring that gives +25% speed
+Rabble Tower 3F (left)			|Dokapon Orb | [Item] Sells for 490 000 gold in a shop or for 90 000 to the king
+Rabble Tower 3F (middle left)	|Wings | [Item] Used to access the Sky Palace
+Rabble Tower 3F (middle right)	|Puppet| [Field Magic] Takes control of the target player for one turn.
