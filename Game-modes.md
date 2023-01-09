@@ -64,7 +64,7 @@ What button allows to scroll faster when in examine mode? | Y button
 What is the effect of the Weak status? | Move 1
 What is the name of the Devil's weapon? | Union Sword
 Which of these weapons is the most expensive? | Halberd
-What are the base damage of Thunder+? | 30
+What are the base damage of Thunder+? | 40
 What item allows the wearer to pass through the toxic swamp safely? | Boots
 Which cursed weapon can attack its owner? | Draco Blade
 What is the selling price of an item compared to the purchasing price? | 50%

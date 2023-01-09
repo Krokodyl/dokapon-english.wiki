@@ -1,39 +1,40 @@
 ## List of Field Magic
 
-ID|Name|Price|Effect|Duration
---- |--- |--- |--- |--- | 
-01 | Thunder  | 800 | Lightning damage to all enemies on a target space |
-02 | Thunder+ | 2600 | Lightning damage to all enemies on a target space |
-03 | Blaze    | 1600 | Fire damage to all enemies on a target space |
-04 | Blaze+   | 3800 | Fire damage to all enemies on a target space |
-05 | Frost    |  | Ice damage to everyone on a target space |
-06 | Fireball |  | Damage to all enemies on the map |
-07 | Dragon   |  | Damage to all enemies on the screen |
-08 | AT down  | 300 | -25% AT to a target enemy | 7 days
-09 | DF down  | 280 | -25% DF to a target enemy | 7 days
-0A | SP down  | 100 | -25% SP to a target enemy | 7 days
-0B | All down |  | -50% AT , DF and SP to a target enemy | 7 days
-0C | Freeze   | 1000 | The target enemy is frozen | 5 days
-0D | Poison   | 200 | The target enemy is poisoned | Until cured
-0E | Curse    | 3000 | The target enemy is cursed | Until cured
-0F | Fear     | 150 | The target enemy is feared | 7 days
-10 | Weaken   | 1200 | The target enemy is weak | 7 days
-11 | Sleep    |  | The target enemy is sleepy | 3 days
-12 | Curse+   | 6000 | Curses all enemies on the screen |
-13 | Poison+  | 2800 | Poisons all enemies on the screen |
-14 | Doom     |  | The target is doomed | ?
-15 | Tornado  | 1500 | Teleports the target enemy to a random town |
-16 | Convoke  | 5800 | Teleports all the enemies on this map to your space |
-17 | Puppet   |  | You take control of the target player<br/>(You cannot sell anything while so) | 1 day
-18 | Conjure  | 12000 | Spawns a monster on the target town |
-19 | Silence  | 400 | The target player cannot use magic | 7 days
-1A | Mix-up   | 40000 | Random effect among those:<br/>- Gives +2 to all stats<br/>- Spawns traps all over the continent<br/>- Swaps everyone's gear randomly<br/>- Swaps everyone's items and magic randomly<br/>- Swaps everyone's gold randomly | 
-1B | Typhoon  | 3500 | All players on screen are teleported to the same random town |
-1C | Summon   | 2400 | Spawns a monster on the target player |
-1D | Swap     | 3200 | You swap places with the target player |
-1E | Silence+ | 3600 | Silences all players on the map | 7 days
-1F | Invasion |  | Spawns monsters in all the towns of the continent |
-20 | Kinesis | 8000 | Teleports the target player or boulder to the target space |
+ID|Name|Damage | Price|Effect|Duration
+--- |--- |--- |--- |--- |--- | 
+01 | Thunder  | 10 | 800 | Lightning damage to all enemies on a target space | 
+02 | Thunder+ | 40 | 2600 | Lightning damage to all enemies on a target space | 
+03 | Blaze    | 30 | 1600 | Fire damage to all enemies on a target space | 
+04 | Blaze+   | 50 | 3800 | Fire damage to all enemies on a target space | 
+05 | Blizzard | 9999 |  | Ice damage to everyone on a target space | 
+06 | Fireball | 60 |  | Damage to all enemies on the map | 
+07 | Dragon   | 70 |  | Damage to all enemies on the screen | 
+08 | AT down  |  | 300 | -25% AT to a target enemy | 7
+09 | DF down  |  | 280 | -25% DF to a target enemy | 7
+0A | SP down  |  | 100 | -25% SP to a target enemy | 7
+0B | All down |  |  | -50% AT , DF and SP to a target enemy | 7
+0C | Freeze   |  | 1000 | The target enemy is frozen | 5
+0D | Poison   |  | 200 | The target enemy is poisoned | ∞
+0E | Curse    |  | 3000 | The target enemy is cursed | ∞
+0F | Fear     |  | 150 | The target enemy is feared | 7
+10 | Weaken   |  | 1200 | The target enemy is weak | 7
+11 | Sleep    |  |  | The target enemy is sleepy | 3
+12 | Curse+   |  | 6000 | Curses all enemies on the screen | 
+13 | Poison+  |  | 2800 | Poisons all enemies on the screen | 
+14 | Doom     |  |  | The target is doomed | ?
+15 | Tornado  |  | 1500 | Teleports the target enemy to a random town | 
+16 | Convoke  |  | 5800 | Teleports all the enemies on this map to your space | 
+17 | Puppet   |  |  | You take control of the target enemy | 1
+18 | Conjure  |  | 12000 | Spawns a monster on the target town | 
+19 | Silence  |  | 400 | The target player cannot use magic | 7
+1A | Mix-up   |  | 40000 | Random effect among those:<br/>- Gives +2 to all stats<br/>- Spawns traps all over the continent<br/>- Swaps everyone's gear randomly<br/>- Swaps everyone's items and magic randomly<br/>- Swaps everyone's gold randomly | 
+1B | Typhoon  |  | 3500 | All players on screen are teleported to the same random town |
+1C | Summon   |  | 2400 | Spawns a monster on the target player |
+1D | Swap     |  | 3200 | You swap places with the target player |
+1E | Silence+ |  | 3600 | Silences all players on the map | 7
+1F | Invasion |  |  | Spawns monsters in all the towns of the continent |
+20 | Kinesis |  | 8000 | Teleports the target player or boulder to the target space |
+
 
 ## Magic Range
 
@@ -45,49 +46,50 @@ Because the screen center is slightly off-center, it's possible for a player to 
 
 ## List of Magic Attacks
 
-ID | Name | Effect
---- | --- | ---
-01 | Fire     | Damage
-02 | Fire+    | Damage
-03 | Zapper   | Damage
-04 | Chiller  | Damage
-05 | Clone    | Damage
-06 | Teleport | Damage
-07 | Aurora   | Damage
-08 | Curse    | Deals damage and curse enemy
-09 | Sleep    | Deals damage and puts enemy to sleep
-0A | Banish   | High damage to enemy. Some damage to self.
-0B | Drain    | Drain HP
-0C | Swap     | Swap current HP
-0D | Steal    | Steals gold. Deals no damage
-0E | Rust     | Destroys equipment. Deals no damage.
-0F | Fire++   | Damage
-10 | Poison   | Deals damage and poison enemy
-11 | Steal    | Steals half gold, 1 item or 1 field magic. Deals no damage
-12 | Rust | Destroys equipment.
-13 | Charm    | Disables Attack & Strike. Deals no damage
-14 | War Cry  | Enemy is feared. May deal damage.
-15 | Massacre | Reduces the HP of all enemies in the fight to 1 digit
-16 | Slash    | May kill instantly (without triggering any revival).
-17 | Petrify  | Deals damage and turns enemy into stone
-18 | Morph    | The caster turns into a carbon copy of their opponent
-19 | Berserk | Deals damage with +50% AT
-1A | Fireblow | Damage
-1B | Soak     | Damage
-1C | Squeeze  | Deals damage, immobilizes (player cannot act in combat and takes damage every turn equals to their level)
-1D | Bind     | Deals damage and disables Counter & Escape
-1E | Sap      | Reduces the magic uses by 1.
-1F | Enflame  | Damage
-20 | Tornado  | Deals damage. May destroy armor.
-21 | Tsunami  | Damage
-22 | Execute  | Deals 9999 damage
-23 | Atomize  | May destroys all items or all magic of the opponent
-24 | Hellfire | Damage
-25 | Twister  | Damage
-26 | Thunder  | Deals damage and may destroy equipment.
-27 | Rob      | Steals items
-28 | Quake    | Deals damage and makes you skip next combat phase.
-29 | Sing | Deals damage and confuse the enemy (the buttons/actions are mixed up)
+ID | Name | Damage<br/>Multiplier | Effect
+--- | --- | --- | ---
+01 | Fire     | 20 | Damage
+02 | Blaze | 50 | Damage
+03 | Shock | 40 | Damage
+04 | Frost | 70 | Damage
+05 | Clone    |  | Damage (calculated like a strike attack)
+06 | Teleport |  | Damage (calculated like a normal attack)
+07 | Aurora   | 90 | Damage
+08 | Curse    | 0 | Curses the enemy
+09 | Sleep    | 0 | Puts enemy to sleep
+0A | Banish   |  | 9999 damage to enemy. Sets your HP to one digit
+0B | Drain    |  | Drains half of the enemy HP
+0C | Swap     |  | Swap current HP
+0D | Steal    |  | Steals gold. Deals no damage
+0E | Rust     |  | Destroys equipment. Deals no damage.
+0F | Inferno | 100 | Damage
+10 | Poison   | 3 | Deals damage and poisons the enemy
+11 | Steal    |  | Steals half gold, 1 item or 1 field magic. Deals no damage
+12 | Rust |  | Destroys equipment.
+13 | Charm    |  | Disables Attack & Strike. Deals no damage
+14 | War Cry  |  | Enemy is feared. May deal damage.
+15 | Massacre |  | Reduces the HP of all enemies in the fight to 1 digit
+16 | Slash    |  | May kill instantly (without triggering any revival).
+17 | Petrify  | 13 | Deals damage and turns enemy into stone
+18 | Morph    |  | The caster turns into a carbon copy of their opponent
+19 | Berserk |  | Deals damage with +50% AT
+1A | Fireblow | 30 | Damage
+1B | Soak     | 35 | Damage
+1C | Squeeze  | 25 | Deals damage, immobilizes (player cannot act in combat and takes damage every turn equals to their level)
+1D | Bind     |  | Deals damage and disables Counter & Escape
+1E | Sap      |  | Reduces the magic uses by 1.
+1F | Enflame  | 50 | Damage
+20 | Tornado  | 50 | Deals damage. May destroy armor.
+21 | Tsunami  | 50 | Damage
+22 | Execute  |  | Deals 9999 damage
+23 | Atomize  |  | May destroys all items or all magic of the opponent
+24 | Hellfire | 66 | Damage
+25 | Twister  |  |
+26 | Thunder  | 65 | Deals damage and may destroy equipment.
+27 | Rob      |  | Steals items
+28 | Quake    | 50 | Deals damage and makes you skip next combat phase.
+29 | Sing | 35 | Deals damage and confuse the enemy (the buttons/actions are mixed up)
+
 
 ## List of Magic Defenses
 

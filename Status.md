@@ -54,3 +54,5 @@
 
 If you try to rob a shop or a town and fail, you become **Wanted**.
 The king puts a bounty on your head.
+
+When you're wanted, you cannot escape from battle against another player.
