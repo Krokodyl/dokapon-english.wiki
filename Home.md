@@ -9,6 +9,10 @@
 ### <a href="https://github.com/Krokodyl/dokapon-english/wiki/Items">Items</a>
 ### <a href="https://github.com/Krokodyl/dokapon-english/wiki/Magic">Magic</a>
 ### <a href="https://github.com/Krokodyl/dokapon-english/wiki/Status">Status</a>
+### <a href="https://github.com/Krokodyl/dokapon-english/wiki/Towns">Towns</a>
+### <a href="https://github.com/Krokodyl/dokapon-english/wiki/Map">Map</a>
+### <a href="https://github.com/Krokodyl/dokapon-english/wiki/Special-Events">Special-Events</a>
+### <a href="https://github.com/Krokodyl/dokapon-english/wiki/Memory-Cheats">Memory-Cheats</a>
 
 
 
