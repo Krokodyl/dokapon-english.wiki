@@ -46,7 +46,7 @@ Stat | Effect
 --- | ---
 Attack (AT) | Increases the damage dealt with Attack or Strike
 Defense (DF) | Reduces the damage taken from Attack or Strike
-Magic (MA) | Increases the damage dealt by Magic Attack<br/>Reduces the damage taken from Magic Attack<br/>Affects Field Magic: damage dealt, damage received, accuracy and dodge rate
+Magic (MA) | Increases the damage dealt by Magic Attack<br/>Reduces the damage taken from Magic Attack<br/>Affects Field Magic: damage dealt, damage received, accuracy and dodge rate<br/>Increases the number of Field Magic you can have (+1 per 10 pts rounded down, min 2, max 8)
 Speed (SP) | Increases the chance to hit and the chance to dodge
 Health | Increases maximum HP by 10 for each point.
 

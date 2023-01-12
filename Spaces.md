@@ -135,19 +135,19 @@ Shops can be attacked for a chance at getting one of the best item sold for free
 
 [[/images/shops1.png|shops1]] [[/images/shops4.png|shops4]] [[/images/shops7.png|shops7]]
 
-More info on the <a href="https://github.com/Krokodyl/dokapon-english/wiki/Items">Items</a>page
+More info on the <a href="https://github.com/Krokodyl/dokapon-english/wiki/Items">Items</a> page
 
 ### Magic shop
 
 [[/images/shops2.png|shops2]] [[/images/shops5.png|shops5]] [[/images/shops8.png|shops8]]
 
-More info on the <a href="https://github.com/Krokodyl/dokapon-english/wiki/Magic">Magic</a>page
+More info on the <a href="https://github.com/Krokodyl/dokapon-english/wiki/Magic">Magic</a> page
 
 ### Weapon shop
 
 [[/images/shops3.png|shops3]] [[/images/shops6.png|shops6]] [[/images/shops9.png|shops9]]
 
-More info on the <a href="https://github.com/Krokodyl/dokapon-english/wiki/Equipment">Equipment</a>page
+More info on the <a href="https://github.com/Krokodyl/dokapon-english/wiki/Equipment">Equipment</a> page
 
 ### Chests
 
@@ -157,7 +157,7 @@ Contains items
 Magic chests: [[/images/chests4.png|chests4]] [[/images/chests5.png|chests5]] [[/images/chests6.png|chests6]]
 Contains Field Magic
 
-Red chests: [[/images/chests7.png|chests7]]
+Red chests: [[/images/chests8.png|chests8]]
 Contains powerful gear but many traps
 
 White chests: [[/images/chests9.png|chests9]]
@@ -165,7 +165,7 @@ Contains powerful gear
 
 ### Special chests
 
-Special chests: [[/images/chests8.png|chests8]]
+Special chests: [[/images/chests7.png|chests7]]
 Unique chests that require a magic key to open
 
 Location | Content | Description

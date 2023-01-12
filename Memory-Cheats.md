@@ -87,3 +87,8 @@ Status Escaped | E3 | 1 | 503 | 5ED | 6D7 | 7C1 | 02 = 2 days left
 Wanted Days | E4 | 1 | 504 | 5EE | 6D8 | 7C2 | FC/7E/3F/1F/0F/07/03 = 7/6/5/4/3/2/1 turns left
 Wanted Sign | E5 | 4 | 505 | 5EF | 6D9 | 7C3 | BF 00 BF 00 = No sign (BB 00 BC 00 = Wanted)
 ? | E7 | 2 | 507 | 5F1 | 6DB | 7C5 | 00 00
+
+## Soft Lock
+
+If an AI uses Puppet on a player in the middle of fight, the game soft locks.
+Solution: Change the Status Puppet value in RAM right after resuming the game. 
