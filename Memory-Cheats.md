@@ -2,7 +2,7 @@
 
 P1, P2, P3, P4 are the four players in turn order.
 
-Player data is starts at offset 7E0420.
+Player data starts at offset 7E0420.
 
 All addresses are hexadecimal.
 
